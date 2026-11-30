@@ -10345,8 +10345,8 @@
     },
     "chances": { "patient_transport": 40 },
     "additional": {
-      "possible_patient": 10,
-      "possible_patient_min": 1,
+      "possible_patient": 2,
+      "possible_patient_min": 0,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -10357,7 +10357,7 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "unavailable_in_normal_missions": true
+      "pump_water_amount": 20000
     },
     "prerequisites": {
       "main_building": 0,
@@ -10368,152 +10368,6 @@
     "overlay_index": null,
     "base_mission_id": 272,
     "additive_overlays": "",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "272/a",
-    "name": "Allagamento (PICCOLO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 2800,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 1,
-      "heavy_rescue_vehicles": 2,
-      "oneof_police_patrol_or_municipal_police": 2,
-      "firetrucks": 2,
-      "water_rescue": 1
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 10,
-      "possible_patient_min": 1,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "unavailable_in_normal_missions": true
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 1,
-      "rescue_stations": 2,
-      "police_stations": 2,
-      "fire_stations": 4
-    },
-    "overlay_index": null,
-    "base_mission_id": 272,
-    "additive_overlays": "a",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "272/b",
-    "name": "Allagamento (PICCOLO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 2800,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "heavy_rescue_vehicles": 2,
-      "pump": 1,
-      "oneof_police_patrol_or_municipal_police": 2,
-      "firetrucks": 2,
-      "min_pump_speed": 2500
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 10,
-      "possible_patient_min": 1,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 20000,
-      "unavailable_in_normal_missions": true
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 2,
-      "police_stations": 2,
-      "water_damage_pump_count": 1,
-      "fire_stations": 4
-    },
-    "overlay_index": null,
-    "base_mission_id": 272,
-    "additive_overlays": "b",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "272/ab",
-    "name": "Allagamento (PICCOLO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 3200,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 1,
-      "heavy_rescue_vehicles": 2,
-      "pump": 1,
-      "oneof_police_patrol_or_municipal_police": 2,
-      "firetrucks": 2,
-      "water_rescue": 1,
-      "min_pump_speed": 2500
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 10,
-      "possible_patient_min": 1,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 20000,
-      "unavailable_in_normal_missions": true
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 1,
-      "rescue_stations": 2,
-      "police_stations": 2,
-      "water_damage_pump_count": 1,
-      "fire_stations": 4
-    },
-    "overlay_index": null,
-    "base_mission_id": 272,
-    "additive_overlays": "ab",
     "mission_categories": ["fire"]
   },
   {
@@ -11042,8 +10896,8 @@
     },
     "chances": { "patient_transport": 40 },
     "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
+      "possible_patient": 3,
+      "possible_patient_min": 0,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11054,7 +10908,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 2
+      "pump_water_amount": 60000,
+      "max_municipal_police_replacing_police_cars": 4
     },
     "prerequisites": {
       "main_building": 0,
@@ -11087,8 +10942,8 @@
     },
     "chances": { "patient_transport": 40 },
     "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
+      "possible_patient": 3,
+      "possible_patient_min": 0,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11099,7 +10954,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 2
+      "pump_water_amount": 60000,
+      "max_municipal_police_replacing_police_cars": 4
     },
     "prerequisites": {
       "main_building": 0,
@@ -11135,55 +10991,8 @@
     },
     "chances": { "patient_transport": 40 },
     "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "max_municipal_police_replacing_police_cars": 2
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 2,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "fire_stations": 8
-    },
-    "overlay_index": null,
-    "base_mission_id": 290,
-    "additive_overlays": "b",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "290/c",
-    "name": "Allagamento (MEDIO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 4500,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "heavy_rescue_vehicles": 4,
-      "pump": 2,
-      "firetrucks": 2,
-      "police_cars": 4,
-      "min_pump_speed": 5000
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
+      "possible_patient": 3,
+      "possible_patient_min": 0,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11195,18 +11004,18 @@
         "Traumatologia"
       ],
       "pump_water_amount": 60000,
-      "max_municipal_police_replacing_police_cars": 2
+      "max_municipal_police_replacing_police_cars": 4
     },
     "prerequisites": {
       "main_building": 0,
+      "wasserrettung": 2,
       "rescue_stations": 8,
       "police_stations": 4,
-      "water_damage_pump_count": 1,
       "fire_stations": 8
     },
     "overlay_index": null,
     "base_mission_id": 290,
-    "additive_overlays": "c",
+    "additive_overlays": "b",
     "mission_categories": ["fire"]
   },
   {
@@ -11232,8 +11041,8 @@
     },
     "chances": { "patient_transport": 40 },
     "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
+      "possible_patient": 3,
+      "possible_patient_min": 0,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11244,7 +11053,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 2
+      "pump_water_amount": 60000,
+      "max_municipal_police_replacing_police_cars": 4
     },
     "prerequisites": {
       "main_building": 0,
@@ -11257,162 +11067,6 @@
     "overlay_index": null,
     "base_mission_id": 290,
     "additive_overlays": "ab",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "290/ac",
-    "name": "Allagamento (MEDIO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 5000,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "heavy_rescue_vehicles": 4,
-      "pump": 2,
-      "amphibious_rescue": 1,
-      "firetrucks": 2,
-      "police_cars": 4,
-      "min_pump_speed": 5000
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 60000,
-      "max_municipal_police_replacing_police_cars": 2
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "water_damage_pump_count": 1,
-      "amphibious_rescue": 1,
-      "fire_stations": 8
-    },
-    "overlay_index": null,
-    "base_mission_id": 290,
-    "additive_overlays": "ac",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "290/bc",
-    "name": "Allagamento (MEDIO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 5500,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 2,
-      "diver_units": 1,
-      "heavy_rescue_vehicles": 4,
-      "pump": 2,
-      "firetrucks": 2,
-      "police_cars": 4,
-      "water_rescue": 2,
-      "min_pump_speed": 5000
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 60000,
-      "max_municipal_police_replacing_police_cars": 2
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 2,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "water_damage_pump_count": 1,
-      "fire_stations": 8
-    },
-    "overlay_index": null,
-    "base_mission_id": 290,
-    "additive_overlays": "bc",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "290/abc",
-    "name": "Allagamento (MEDIO)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 6000,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 2,
-      "diver_units": 1,
-      "heavy_rescue_vehicles": 4,
-      "pump": 2,
-      "amphibious_rescue": 1,
-      "firetrucks": 2,
-      "police_cars": 4,
-      "water_rescue": 2,
-      "min_pump_speed": 5000
-    },
-    "chances": { "patient_transport": 40 },
-    "additional": {
-      "possible_patient": 15,
-      "possible_patient_min": 4,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 60000,
-      "max_municipal_police_replacing_police_cars": 2
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 2,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "water_damage_pump_count": 1,
-      "amphibious_rescue": 1,
-      "fire_stations": 8
-    },
-    "overlay_index": null,
-    "base_mission_id": 290,
-    "additive_overlays": "abc",
     "mission_categories": ["fire"]
   },
   {
@@ -11604,9 +11258,9 @@
     },
     "chances": { "patient_transport": 25 },
     "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
+      "possible_patient": 4,
+      "possible_patient_min": 0,
+      "average_min_fire_personnel": 10,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11617,7 +11271,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 4
+      "pump_water_amount": 200000,
+      "max_municipal_police_replacing_police_cars": 8
     },
     "prerequisites": {
       "main_building": 0,
@@ -11653,9 +11308,9 @@
     },
     "chances": { "patient_transport": 25 },
     "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
+      "possible_patient": 4,
+      "possible_patient_min": 0,
+      "average_min_fire_personnel": 10,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11666,7 +11321,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 4
+      "pump_water_amount": 200000,
+      "max_municipal_police_replacing_police_cars": 8
     },
     "prerequisites": {
       "main_building": 0,
@@ -11705,9 +11361,9 @@
     },
     "chances": { "patient_transport": 25 },
     "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
+      "possible_patient": 4,
+      "possible_patient_min": 0,
+      "average_min_fire_personnel": 10,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11718,7 +11374,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 4
+      "pump_water_amount": 200000,
+      "max_municipal_police_replacing_police_cars": 8
     },
     "prerequisites": {
       "main_building": 0,
@@ -11731,58 +11388,6 @@
     "overlay_index": null,
     "base_mission_id": 296,
     "additive_overlays": "b",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "296/c",
-    "name": "Allagamento (GRANDE)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 11500,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "mobile_command_vehicles": 1,
-      "police_helicopters": 1,
-      "heavy_rescue_vehicles": 8,
-      "pump": 4,
-      "firetrucks": 6,
-      "police_cars": 8,
-      "min_pump_speed": 10000
-    },
-    "chances": { "patient_transport": 25 },
-    "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 200000,
-      "max_municipal_police_replacing_police_cars": 4
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "police_helicopter_stations": 1,
-      "water_damage_pump_count": 2,
-      "fire_stations": 12
-    },
-    "overlay_index": null,
-    "base_mission_id": 296,
-    "additive_overlays": "c",
     "mission_categories": ["fire"]
   },
   {
@@ -11810,9 +11415,9 @@
     },
     "chances": { "patient_transport": 25 },
     "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
+      "possible_patient": 4,
+      "possible_patient_min": 0,
+      "average_min_fire_personnel": 10,
       "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
       "filter_id": "firehouse_missions",
       "possible_patient_specializations": [
@@ -11823,7 +11428,8 @@
         "Medicina interna generale",
         "Traumatologia"
       ],
-      "max_municipal_police_replacing_police_cars": 4
+      "pump_water_amount": 200000,
+      "max_municipal_police_replacing_police_cars": 8
     },
     "prerequisites": {
       "main_building": 0,
@@ -11837,174 +11443,6 @@
     "overlay_index": null,
     "base_mission_id": 296,
     "additive_overlays": "ab",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "296/ac",
-    "name": "Allagamento (GRANDE)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 12000,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "mobile_command_vehicles": 1,
-      "police_helicopters": 1,
-      "heavy_rescue_vehicles": 8,
-      "pump": 4,
-      "amphibious_rescue": 1,
-      "firetrucks": 6,
-      "police_cars": 8,
-      "min_pump_speed": 10000
-    },
-    "chances": { "patient_transport": 25 },
-    "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 200000,
-      "max_municipal_police_replacing_police_cars": 4
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "police_helicopter_stations": 1,
-      "water_damage_pump_count": 2,
-      "amphibious_rescue": 1,
-      "fire_stations": 12
-    },
-    "overlay_index": null,
-    "base_mission_id": 296,
-    "additive_overlays": "ac",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "296/bc",
-    "name": "Allagamento (GRANDE)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 13500,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 4,
-      "mobile_command_vehicles": 1,
-      "diver_units": 2,
-      "police_helicopters": 1,
-      "heavy_rescue_vehicles": 8,
-      "pump": 4,
-      "firetrucks": 6,
-      "police_cars": 8,
-      "water_rescue": 4,
-      "min_pump_speed": 10000
-    },
-    "chances": { "patient_transport": 25 },
-    "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 200000,
-      "max_municipal_police_replacing_police_cars": 4
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 4,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "police_helicopter_stations": 1,
-      "water_damage_pump_count": 2,
-      "fire_stations": 12
-    },
-    "overlay_index": null,
-    "base_mission_id": 296,
-    "additive_overlays": "bc",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "296/abc",
-    "name": "Allagamento (GRANDE)",
-    "place": "",
-    "place_array": [],
-    "average_credits": 14000,
-    "generated_by": "",
-    "icons": [
-      "/images/fire_gruen.png",
-      "/images/fire_gelb.png",
-      "/images/fire_rot.png"
-    ],
-    "requirements": {
-      "boats": 4,
-      "mobile_command_vehicles": 1,
-      "diver_units": 2,
-      "police_helicopters": 1,
-      "heavy_rescue_vehicles": 8,
-      "pump": 4,
-      "amphibious_rescue": 1,
-      "firetrucks": 6,
-      "police_cars": 8,
-      "water_rescue": 4,
-      "min_pump_speed": 10000
-    },
-    "chances": { "patient_transport": 25 },
-    "additional": {
-      "possible_patient": 25,
-      "possible_patient_min": 10,
-      "average_min_fire_personnel": 40,
-      "patient_it_code_possible": ["ZC01R", "ZC01G", "ZC01V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia",
-        "Medicina interna generale",
-        "Traumatologia"
-      ],
-      "pump_water_amount": 200000,
-      "max_municipal_police_replacing_police_cars": 4
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "wasserrettung": 4,
-      "rescue_stations": 8,
-      "police_stations": 4,
-      "police_helicopter_stations": 1,
-      "water_damage_pump_count": 2,
-      "amphibious_rescue": 1,
-      "fire_stations": 12
-    },
-    "overlay_index": null,
-    "base_mission_id": 296,
-    "additive_overlays": "abc",
     "mission_categories": ["fire"]
   },
   {
@@ -31584,164 +31022,6 @@
     "mission_categories": ["fire"]
   },
   {
-    "id": "813",
-    "name": "Rissa per concorso di maglione natalizio brutto",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1800,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": { "police_cars": 3 },
-    "chances": { "patient_transport": 60 },
-    "additional": {
-      "possible_patient": 3,
-      "possible_patient_min": 0,
-      "min_possible_prisoners": 0,
-      "max_possible_prisoners": 2,
-      "patient_it_code_possible": ["ZC20R", "ZC20G", "ZC20V"],
-      "filter_id": "police_station_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Medicina interna generale",
-        "Medicina interna generale"
-      ],
-      "date_start": "2025-12-08T10:00:00+01:00",
-      "date_end": "2026-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [0],
-      "patient_specialization_captions": ["Medicina interna generale"],
-      "patient_specializations": "Medicina interna generale"
-    },
-    "prerequisites": {
-      "main_building": 6,
-      "rescue_stations": 2,
-      "police_stations": 3
-    },
-    "overlay_index": null,
-    "base_mission_id": 813,
-    "additive_overlays": "",
-    "mission_categories": ["police"]
-  },
-  {
-    "id": "814",
-    "name": "Incendio nella casa di pan di zenzero",
-    "place": "",
-    "place_array": [],
-    "average_credits": 3200,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "battalion_chief_vehicles": 1,
-      "firetrucks": 5,
-      "police_cars": 4
-    },
-    "chances": { "patient_transport": 25 },
-    "additional": {
-      "possible_patient": 3,
-      "possible_patient_min": 0,
-      "patient_it_code_possible": ["ZC20R", "ZC20G", "ZC20V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Medicina interna generale",
-        "Medicina interna generale"
-      ],
-      "date_start": "2025-12-08T10:00:00+01:00",
-      "date_end": "2026-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [0],
-      "patient_specialization_captions": ["Medicina interna generale"],
-      "patient_specializations": "Medicina interna generale"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 3,
-      "police_stations": 4,
-      "fire_stations": 7
-    },
-    "overlay_index": null,
-    "base_mission_id": 814,
-    "additive_overlays": "",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "815",
-    "name": "Pedone investito da renna",
-    "place": "",
-    "place_array": [],
-    "average_credits": 1600,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": {
-      "battalion_chief_vehicles": 1,
-      "heavy_rescue_vehicles": 1,
-      "police_cars": 1
-    },
-    "chances": { "patient_transport": 85 },
-    "additional": {
-      "possible_patient": 1,
-      "possible_patient_min": 1,
-      "patient_it_code_possible": ["ZC20R", "ZC20G", "ZC20V"],
-      "filter_id": "firehouse_missions",
-      "possible_patient_specializations": [
-        "Medicina interna generale",
-        "Medicina interna generale",
-        "Medicina interna generale"
-      ],
-      "date_start": "2025-12-22T10:00:00+01:00",
-      "date_end": "2026-12-26T23:59:59+01:00",
-      "patient_specialization_ids": [4],
-      "patient_specialization_captions": ["Traumatologia"],
-      "patient_specializations": "Traumatologia"
-    },
-    "prerequisites": {
-      "main_building": 0,
-      "rescue_stations": 5,
-      "police_stations": 1,
-      "fire_stations": 6
-    },
-    "overlay_index": null,
-    "base_mission_id": 815,
-    "additive_overlays": "",
-    "mission_categories": ["fire"]
-  },
-  {
-    "id": "816",
-    "name": "Elfi in protesta",
-    "place": "",
-    "place_array": [],
-    "average_credits": 2300,
-    "generated_by": "",
-    "icons": [
-      "/images/xmas_gruen.png",
-      "/images/xmas_gelb.png",
-      "/images/xmas_rot.png"
-    ],
-    "requirements": { "k9": 2, "police_cars": 5 },
-    "chances": {},
-    "additional": {
-      "max_possible_prisoners": 4,
-      "filter_id": "police_station_missions",
-      "date_start": "2025-12-22T10:00:00+01:00",
-      "date_end": "2026-12-26T23:59:59+01:00"
-    },
-    "prerequisites": { "main_building": 6, "police_stations": 7 },
-    "overlay_index": null,
-    "base_mission_id": 816,
-    "additive_overlays": "",
-    "mission_categories": ["police"]
-  },
-  {
     "id": "817",
     "name": "Il festival viene allagato",
     "place": "Luna park",
@@ -35256,7 +34536,7 @@
       "/images/cuffs_gelb.png",
       "/images/cuffs_rot.png"
     ],
-    "requirements": { "police_cars": 1 },
+    "requirements": { "police_cars": 2 },
     "chances": {},
     "additional": { "filter_id": "police_station_missions" },
     "prerequisites": { "main_building": 6, "police_stations": 1 },
