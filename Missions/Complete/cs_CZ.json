@@ -35085,6 +35085,40 @@
     "mission_categories": ["police"]
   },
   {
+    "id": "815",
+    "name": "Koordinovan\u00e9 zat\u00fdk\u00e1n\u00ed p\u0159i rozs\u00e1hl\u00e9m korup\u010dn\u00edm vy\u0161et\u0159ov\u00e1n\u00ed",
+    "place": "",
+    "place_array": [],
+    "average_credits": 5600,
+    "generated_by": "",
+    "icons": [
+      "/images/zoom_gruen.png",
+      "/images/zoom_gelb.png",
+      "/images/zoom_rot.png"
+    ],
+    "requirements": {
+      "police_investigation": 1,
+      "criminal_investigation": 1,
+      "police_cars": 5
+    },
+    "chances": {},
+    "additional": {
+      "min_possible_prisoners": 2,
+      "max_possible_prisoners": 5,
+      "filter_id": "police_station_missions"
+    },
+    "prerequisites": {
+      "main_building": 6,
+      "police_stations": 8,
+      "criminal_investigation_count": 1,
+      "police_investigation": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 815,
+    "additive_overlays": "",
+    "mission_categories": ["police"]
+  },
+  {
     "id": "816",
     "name": "Hav\u00e1rie vrtn\u00e9 soupravy",
     "place": "Vrtn\u00e9 pracovi\u0161t\u011b",
@@ -35651,5 +35685,84 @@
     "base_mission_id": 826,
     "additive_overlays": "",
     "mission_categories": ["ambulance"]
+  },
+  {
+    "id": "827",
+    "name": "Po\u017e\u00e1r su\u0161\u00e1rny pr\u00e1dla v bytov\u00e9m dom\u011b",
+    "place": "",
+    "place_array": [],
+    "average_credits": 3600,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "water_needed": 22000,
+      "firetrucks": 4,
+      "police_cars": 1
+    },
+    "chances": { "patient_transport": 100, "patient_critical_care": 60 },
+    "additional": {
+      "possible_patient": 5,
+      "filter_id": "firehouse_missions",
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["V\u0161eobecn\u00fd internista"],
+      "patient_specializations": "V\u0161eobecn\u00fd internista"
+    },
+    "prerequisites": {
+      "main_building": 0,
+      "rescue_stations": 4,
+      "police_stations": 2,
+      "fire_stations": 7
+    },
+    "overlay_index": null,
+    "base_mission_id": 827,
+    "additive_overlays": "",
+    "mission_categories": ["fire", "urban"]
+  },
+  {
+    "id": "827/a",
+    "name": "Po\u017e\u00e1r su\u0161\u00e1rny pr\u00e1dla v bytov\u00e9m dom\u011b",
+    "place": "",
+    "place_array": [],
+    "average_credits": 3600,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "water_needed": 22000,
+      "firetrucks": 4,
+      "police_cars": 1,
+      "min_pump_speed": 1000
+    },
+    "chances": { "patient_transport": 100, "patient_critical_care": 60 },
+    "additional": {
+      "possible_patient": 5,
+      "filter_id": "firehouse_missions",
+      "pump_water_amount": 2000,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["V\u0161eobecn\u00fd internista"],
+      "patient_specializations": "V\u0161eobecn\u00fd internista"
+    },
+    "prerequisites": {
+      "main_building": 0,
+      "rescue_stations": 4,
+      "police_stations": 2,
+      "water_damage_pump_count": 1,
+      "fire_stations": 7
+    },
+    "overlay_index": null,
+    "base_mission_id": 827,
+    "additive_overlays": "a",
+    "mission_categories": ["fire", "urban"]
   }
 ]
