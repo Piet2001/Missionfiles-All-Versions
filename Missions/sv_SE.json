@@ -26106,5 +26106,46 @@
     "base_mission_id": 763,
     "additive_overlays": "",
     "mission_categories": ["police"]
+  },
+  {
+    "id": "764",
+    "name": "Kajakpaddlare försvunnen i dimma",
+    "place": "",
+    "place_array": [],
+    "average_credits": 5500,
+    "generated_by": "",
+    "icons": [
+      "/images/waterpark_gruen.png",
+      "/images/waterpark_gelb.png",
+      "/images/waterpark_rot.png"
+    ],
+    "requirements": {
+      "coastal_boat": 3,
+      "search_and_rescue_helicopter": 2,
+      "police_cars": 2
+    },
+    "chances": { "patient_transport": 100, "helicopter": 100 },
+    "additional": {
+      "possible_patient": 3,
+      "max_possible_prisoners": 2,
+      "filter_id": "coastal_rescue_missions",
+      "vehicle_groups": ["ocean_missions"],
+      "uses_custom_spawn_area": true,
+      "handoff_possible_via_building_types": [24, 28],
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologi"],
+      "patient_specializations": "Traumatologi"
+    },
+    "prerequisites": {
+      "main_building": 24,
+      "rescue_stations": 2,
+      "police_stations": 2,
+      "coastal_rescue_small_count": 6,
+      "search_and_rescue_helicopter": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 764,
+    "additive_overlays": "",
+    "mission_categories": ["coastal_rescue"]
   }
 ]
