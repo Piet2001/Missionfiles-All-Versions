@@ -34459,5 +34459,89 @@
     "base_mission_id": 827,
     "additive_overlays": "a",
     "mission_categories": ["fire", "urban"]
+  },
+  {
+    "id": "828",
+    "name": "Utržení těžního lana",
+    "place": "Vrtné pracoviště",
+    "place_array": ["Vrtné pracoviště"],
+    "average_credits": 1800,
+    "generated_by": "",
+    "icons": [
+      "/images/drillingsite_gruen.png",
+      "/images/drillingsite_gelb.png",
+      "/images/drillingsite_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "mining_heavy_rescue": 1,
+      "mining_command": 2,
+      "mining_ambulance": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [818, 820],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Všeobecný internista"],
+      "patient_specializations": "Všeobecný internista"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 3,
+      "mining_rescue": 2,
+      "mining_ambulance": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 828,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "828/a",
+    "name": "Utržení těžního lana",
+    "place": "Vrtné pracoviště",
+    "place_array": ["Vrtné pracoviště"],
+    "average_credits": 2400,
+    "generated_by": "",
+    "icons": [
+      "/images/drillingsite_gruen.png",
+      "/images/drillingsite_gelb.png",
+      "/images/drillingsite_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "mining_heavy_rescue": 2,
+      "mining_command": 2,
+      "mining_ambulance": 1,
+      "mining_breathing_protection": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [818, 820],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Všeobecný internista"],
+      "patient_specializations": "Všeobecný internista"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 3,
+      "mining_rescue": 2,
+      "mining_ambulance": 1,
+      "mining_breathing_protection": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 828,
+    "additive_overlays": "a",
+    "mission_categories": ["mining"]
   }
 ]
