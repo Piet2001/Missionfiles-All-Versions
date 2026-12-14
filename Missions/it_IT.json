@@ -34389,6 +34389,52 @@
     "mission_categories": ["police"]
   },
   {
+    "id": "901",
+    "name": "Alpinista Colpito da Ipotermia al Rifugio",
+    "place": "Via di arrampicata alpina",
+    "place_array": ["Via di arrampicata alpina"],
+    "average_credits": 1400,
+    "generated_by": "",
+    "icons": [
+      "/images/climbing_gruen.png",
+      "/images/climbing_gelb.png",
+      "/images/climbing_rot.png"
+    ],
+    "requirements": {
+      "heli_tech": 1,
+      "personnel_educations": { "heli_tech": 1 }
+    },
+    "chances": { "patient_transport": 75, "helicopter": 90 },
+    "additional": {
+      "possible_patient": 2,
+      "possible_patient_min": 1,
+      "patient_it_code_possible": ["ZC01G", "ZC01R"],
+      "filter_id": "mountain_missions",
+      "possible_patient_specializations": [
+        "Medicina interna generale",
+        "Traumatologia",
+        "Medicina interna generale",
+        "Traumatologia"
+      ],
+      "vehicle_groups": ["mountain_missions", "default"],
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia",
+      "personnel_educations": { "Tecnico di Elisoccorso": 1 }
+    },
+    "prerequisites": {
+      "main_building": 31,
+      "rescue_stations": 3,
+      "personnel_educations": { "heli_tech": 2 },
+      "mountain_rescue": 2,
+      "heli_tech": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 901,
+    "additive_overlays": "",
+    "mission_categories": ["mountain"]
+  },
+  {
     "id": "903",
     "name": "Incidente con il muletto",
     "place": "Fabbrica",
