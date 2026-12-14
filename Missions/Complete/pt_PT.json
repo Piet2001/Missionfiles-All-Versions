@@ -26596,5 +26596,46 @@
     "base_mission_id": 757,
     "additive_overlays": "a",
     "mission_categories": ["police"]
+  },
+  {
+    "id": "758",
+    "name": "Autocarro preso na passagem de n\u00edvel",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1500,
+    "generated_by": "",
+    "icons": [
+      "/images/caraccident_gruen.png",
+      "/images/caraccident_gelb.png",
+      "/images/caraccident_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "heavy_rescue_vehicles": 2,
+      "firetrucks": 8,
+      "police_cars": 9
+    },
+    "chances": { "patient_transport": 40 },
+    "additional": {
+      "possible_patient": 10,
+      "filter_id": "tow_trucks_missions",
+      "possible_crashed_car_min": 10,
+      "possible_crashed_car_max": 25,
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia"
+    },
+    "prerequisites": {
+      "main_building": 27,
+      "rescue_stations": 3,
+      "police_stations": 5,
+      "tow_trucks": 10,
+      "fire_stations": 4
+    },
+    "overlay_index": null,
+    "base_mission_id": 758,
+    "additive_overlays": "",
+    "mission_categories": ["tow_trucks", "tow_trucks_only"]
   }
 ]

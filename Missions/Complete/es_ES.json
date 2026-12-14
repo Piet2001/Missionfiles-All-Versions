@@ -26331,5 +26331,38 @@
     "base_mission_id": 746,
     "additive_overlays": "",
     "mission_categories": ["ambulance"]
+  },
+  {
+    "id": "747",
+    "name": "Kayakistas arrastrados por la corriente",
+    "place": "Playa",
+    "place_array": ["Playa"],
+    "average_credits": 1200,
+    "generated_by": "",
+    "icons": [
+      "/images/waterpark_gruen.png",
+      "/images/waterpark_gelb.png",
+      "/images/waterpark_rot.png"
+    ],
+    "requirements": { "coastal_rescue": 2, "boats": 1 },
+    "chances": { "patient_transport": 45, "patient_critical_care": 40 },
+    "additional": {
+      "possible_patient": 1,
+      "filter_id": "coastal_rescue_missions",
+      "vehicle_groups": ["ocean_missions"],
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Medicina interna general"],
+      "patient_specializations": "Medicina interna general"
+    },
+    "prerequisites": {
+      "main_building": 23,
+      "rescue_stations": 3,
+      "coastal_rescue_small_count": 2,
+      "coastal_plane_count": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 747,
+    "additive_overlays": "",
+    "mission_categories": ["coastal_rescue"]
   }
 ]
