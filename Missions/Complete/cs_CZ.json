@@ -35848,5 +35848,74 @@
     "base_mission_id": 828,
     "additive_overlays": "a",
     "mission_categories": ["mining"]
+  },
+  {
+    "id": "829",
+    "name": "Paraglidista zachycen\u00fd na strom\u011b ve svahu",
+    "place": "Sk\u00e1la",
+    "place_array": ["Sk\u00e1la"],
+    "average_credits": 1300,
+    "generated_by": "",
+    "icons": [
+      "/images/climbing_gruen.png",
+      "/images/climbing_gelb.png",
+      "/images/climbing_rot.png"
+    ],
+    "requirements": { "personnel_educations": { "mountain_height_rescue": 4 } },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "filter_id": "mountain_missions",
+      "uses_custom_spawn_area": true,
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["V\u0161eobecn\u00fd internista"],
+      "patient_specializations": "V\u0161eobecn\u00fd internista",
+      "personnel_educations": { "Horolezec horolezec": 4 }
+    },
+    "prerequisites": {
+      "main_building": 26,
+      "rescue_stations": 1,
+      "personnel_educations": { "mountain_height_rescue": 6 },
+      "mountain_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 829,
+    "additive_overlays": "",
+    "mission_categories": ["mountain"]
+  },
+  {
+    "id": "830",
+    "name": "Z\u0159\u00edcen\u00ed \u010d\u00e1sti horsk\u00e9 stezky",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1600,
+    "generated_by": "",
+    "icons": [
+      "/images/hiking_gruen.png",
+      "/images/hiking_gelb.png",
+      "/images/hiking_rot.png"
+    ],
+    "requirements": { "mountain_atv": 1, "mountain_atv_trailer": 1 },
+    "chances": { "patient_transport": 100, "helicopter": 10 },
+    "additional": {
+      "possible_patient": 2,
+      "possible_patient_min": 1,
+      "filter_id": "mountain_missions",
+      "uses_custom_spawn_area": true,
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["\u00darazov\u00e1 chirurgie"],
+      "patient_specializations": "\u00darazov\u00e1 chirurgie"
+    },
+    "prerequisites": {
+      "main_building": 26,
+      "rescue_stations": 1,
+      "mountain_rescue": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 830,
+    "additive_overlays": "",
+    "mission_categories": ["mountain"]
   }
 ]

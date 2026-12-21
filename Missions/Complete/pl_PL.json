@@ -36500,5 +36500,1253 @@
     "base_mission_id": 944,
     "additive_overlays": "",
     "mission_categories": ["tow_trucks", "tow_trucks_only"]
+  },
+  {
+    "id": "945",
+    "name": "Samoch\u00f3d dostawczy zaklinowany pod niskim wiaduktem",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1300,
+    "generated_by": "",
+    "icons": [
+      "/images/caraccident_gruen.png",
+      "/images/caraccident_gelb.png",
+      "/images/caraccident_rot.png"
+    ],
+    "requirements": { "traffic_car": 1, "police_cars": 1 },
+    "chances": {},
+    "additional": {
+      "filter_id": "tow_trucks_missions",
+      "possible_crashed_car_min": 1,
+      "possible_crashed_car_max": 1,
+      "possible_crashed_car_large_min": 1,
+      "possible_crashed_car_large_max": 1
+    },
+    "prerequisites": {
+      "main_building": 25,
+      "police_stations": 1,
+      "tow_trucks": 2,
+      "tow_trucks_large": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 945,
+    "additive_overlays": "",
+    "mission_categories": ["tow_trucks", "tow_trucks_only"]
+  },
+  {
+    "id": "950",
+    "name": "Awaria urz\u0105dzenia wiertniczego",
+    "place": "Miejsce wiercenia",
+    "place_array": ["Miejsce wiercenia"],
+    "average_credits": 1500,
+    "generated_by": "",
+    "icons": [
+      "/images/drillingsite_gruen.png",
+      "/images/drillingsite_gelb.png",
+      "/images/drillingsite_rot.png"
+    ],
+    "requirements": { "battalion_chief_vehicles": 1, "mining_command": 1 },
+    "chances": { "patient_transport": 30, "patient_critical_care": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [952, 954],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 6,
+      "mining_rescue": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 950,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "950/a",
+    "name": "Awaria urz\u0105dzenia wiertniczego",
+    "place": "Miejsce wiercenia",
+    "place_array": ["Miejsce wiercenia"],
+    "average_credits": 2100,
+    "generated_by": "",
+    "icons": [
+      "/images/drillingsite_gruen.png",
+      "/images/drillingsite_gelb.png",
+      "/images/drillingsite_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "mining_command": 1,
+      "mining_heavy_rescue": 1
+    },
+    "chances": { "patient_transport": 30, "patient_critical_care": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [952, 954],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 6,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 950,
+    "additive_overlays": "a",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "951",
+    "name": "G\u00f3rnicy uwi\u0119zieni pod zawa\u0142em",
+    "place": "Kopalnia\nMiejsce wiercenia\nKamienio\u0142om",
+    "place_array": ["Kopalnia", "Miejsce wiercenia", "Kamienio\u0142om"],
+    "average_credits": 5000,
+    "generated_by": "",
+    "icons": [
+      "/images/fallingrocks_gruen.png",
+      "/images/fallingrocks_gelb.png",
+      "/images/fallingrocks_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 2,
+      "battalion_chief_vehicles": 3,
+      "mining_command": 2,
+      "mining_heavy_rescue": 2,
+      "personnel_educations": { "mining_ambulance": 2 }
+    },
+    "chances": { "patient_transport": 30, "patient_critical_care": 60 },
+    "additional": {
+      "possible_patient": 5,
+      "possible_patient_min": 3,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia",
+      "personnel_educations": { "Lekarz pogotowia g\u00f3rniczego": 2 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 6,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 951,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "951/a",
+    "name": "G\u00f3rnicy uwi\u0119zieni pod zawa\u0142em",
+    "place": "Kopalnia\nMiejsce wiercenia\nKamienio\u0142om",
+    "place_array": ["Kopalnia", "Miejsce wiercenia", "Kamienio\u0142om"],
+    "average_credits": 5500,
+    "generated_by": "",
+    "icons": [
+      "/images/fallingrocks_gruen.png",
+      "/images/fallingrocks_gelb.png",
+      "/images/fallingrocks_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 2,
+      "battalion_chief_vehicles": 3,
+      "mining_command": 2,
+      "mining_heavy_rescue": 2,
+      "mining_logistics": 1,
+      "personnel_educations": { "mining_ambulance": 2 }
+    },
+    "chances": { "patient_transport": 30, "patient_critical_care": 60 },
+    "additional": {
+      "possible_patient": 5,
+      "possible_patient_min": 3,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia",
+      "personnel_educations": { "Lekarz pogotowia g\u00f3rniczego": 2 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 6,
+      "mining_rescue": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 951,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "952",
+    "name": "Wyciek metanu",
+    "place": "Kopalnia\nMiejsce wiercenia",
+    "place_array": ["Kopalnia", "Miejsce wiercenia"],
+    "average_credits": 2500,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "personnel_educations": { "mining_chromatograph": 1 }
+    },
+    "chances": { "patient_transport": 30, "patient_critical_care": 30 },
+    "additional": {
+      "possible_patient": 10,
+      "possible_patient_min": 3,
+      "followup_missions_ids": [953, 955],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": { "Chromatografer": 1 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 4,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 952,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "952/a",
+    "name": "Wyciek metanu",
+    "place": "Kopalnia\nMiejsce wiercenia",
+    "place_array": ["Kopalnia", "Miejsce wiercenia"],
+    "average_credits": 3100,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_nitro": 1,
+      "personnel_educations": { "mining_chromatograph": 1 }
+    },
+    "chances": { "patient_transport": 30, "patient_critical_care": 30 },
+    "additional": {
+      "possible_patient": 10,
+      "possible_patient_min": 3,
+      "followup_missions_ids": [953, 955],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": { "Chromatografer": 1 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 4,
+      "mining_rescue": 2,
+      "mining_coal": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 952,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "953",
+    "name": "Niedob\u00f3r tlenu",
+    "place": "Kopalnia\nMiejsce wiercenia",
+    "place_array": ["Kopalnia", "Miejsce wiercenia"],
+    "average_credits": 7500,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 3,
+      "personnel_educations": {
+        "mining_chromatograph": 1,
+        "mining_ambulance": 2
+      }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 10,
+      "possible_patient_min": 5,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": {
+        "Chromatografer": 1,
+        "Lekarz pogotowia g\u00f3rniczego": 2
+      }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 3,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 953,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "954",
+    "name": "Po\u017car urz\u0105dzenia wiertniczego",
+    "place": "Miejsce wiercenia",
+    "place_array": ["Miejsce wiercenia"],
+    "average_credits": 9000,
+    "generated_by": "",
+    "icons": [
+      "/images/drillingsite_gruen.png",
+      "/images/drillingsite_gelb.png",
+      "/images/drillingsite_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 3,
+      "mobile_air_vehicles": 1,
+      "water_tankers": 2,
+      "mining_command": 3,
+      "mining_heavy_rescue": 2,
+      "firetrucks": 10,
+      "police_cars": 4
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 8,
+      "possible_patient_min": 3,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "police_stations": 3,
+      "fire_stations": 7,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 954,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "955",
+    "name": "Wybuch w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 9000,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "mobile_air_vehicles": 1,
+      "water_tankers": 1,
+      "heavy_rescue_vehicles": 4,
+      "water_needed": 40000,
+      "mining_command": 3,
+      "mining_heavy_rescue": 2,
+      "firetrucks": 6,
+      "police_cars": 6,
+      "personnel_educations": {
+        "mining_ambulance": 3,
+        "mining_chromatograph": 1
+      }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 40,
+      "possible_patient_min": 5,
+      "filter_id": "mining_missions",
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": {
+        "Lekarz pogotowia g\u00f3rniczego": 3,
+        "Chromatografer": 1
+      }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "police_stations": 2,
+      "fire_stations": 7,
+      "mining_rescue": 3
+    },
+    "overlay_index": null,
+    "base_mission_id": 955,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "955/a",
+    "name": "Wybuch w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 9600,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "mobile_air_vehicles": 1,
+      "water_tankers": 1,
+      "heavy_rescue_vehicles": 4,
+      "water_needed": 40000,
+      "mining_command": 3,
+      "mining_heavy_rescue": 2,
+      "mining_nitro": 1,
+      "firetrucks": 6,
+      "police_cars": 6,
+      "personnel_educations": {
+        "mining_ambulance": 3,
+        "mining_chromatograph": 1
+      }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 40,
+      "possible_patient_min": 5,
+      "filter_id": "mining_missions",
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": {
+        "Lekarz pogotowia g\u00f3rniczego": 3,
+        "Chromatografer": 1
+      }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "police_stations": 2,
+      "fire_stations": 7,
+      "mining_rescue": 3,
+      "mining_coal": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 955,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "955/b",
+    "name": "Wybuch w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 11250,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "mobile_air_vehicles": 1,
+      "water_tankers": 1,
+      "heavy_rescue_vehicles": 4,
+      "water_needed": 40000,
+      "mining_command": 4,
+      "mining_heavy_rescue": 2,
+      "firetrucks": 6,
+      "police_cars": 6,
+      "personnel_educations": {
+        "mining_ambulance": 3,
+        "mining_chromatograph": 1
+      }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 40,
+      "possible_patient_min": 5,
+      "filter_id": "mining_missions",
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": {
+        "Lekarz pogotowia g\u00f3rniczego": 3,
+        "Chromatografer": 1
+      }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "police_stations": 2,
+      "fire_stations": 7,
+      "mining_rescue": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 955,
+    "additive_overlays": "b",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "955/ab",
+    "name": "Wybuch w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 11850,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": {
+      "platform_trucks": 1,
+      "battalion_chief_vehicles": 1,
+      "mobile_air_vehicles": 1,
+      "water_tankers": 1,
+      "heavy_rescue_vehicles": 4,
+      "water_needed": 40000,
+      "mining_command": 4,
+      "mining_heavy_rescue": 2,
+      "mining_nitro": 1,
+      "firetrucks": 6,
+      "police_cars": 6,
+      "personnel_educations": {
+        "mining_ambulance": 3,
+        "mining_chromatograph": 1
+      }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 40,
+      "possible_patient_min": 5,
+      "filter_id": "mining_missions",
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": {
+        "Lekarz pogotowia g\u00f3rniczego": 3,
+        "Chromatografer": 1
+      }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "police_stations": 2,
+      "fire_stations": 7,
+      "mining_rescue": 1,
+      "mining_coal": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 955,
+    "additive_overlays": "ab",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "956",
+    "name": "Wdarcie w\u00f3d podziemnych",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 1500,
+    "generated_by": "",
+    "icons": [
+      "/images/diving_gruen.png",
+      "/images/diving_gelb.png",
+      "/images/diving_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_rescue_diver": 1,
+      "mining_water_rescue": 1
+    },
+    "chances": {},
+    "additional": {
+      "followup_missions_ids": [957],
+      "filter_id": "mining_missions"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "mining_rescue": 2,
+      "mining_diving": 1,
+      "mining_pump": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 956,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "957",
+    "name": "Zalanie maszynowni w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4000,
+    "generated_by": "",
+    "icons": [
+      "/images/flood_gruen.png",
+      "/images/flood_gelb.png",
+      "/images/flood_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_heavy_rescue": 1,
+      "mining_water_rescue": 1,
+      "min_pump_speed": 10000
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "mining_missions",
+      "pump_water_amount": 70000
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "fire_stations": 6,
+      "mining_rescue": 2,
+      "mining_pump": 1,
+      "mining_high_capacity_pump": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 957,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "957/a",
+    "name": "Zalanie maszynowni w kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4800,
+    "generated_by": "",
+    "icons": [
+      "/images/flood_gruen.png",
+      "/images/flood_gelb.png",
+      "/images/flood_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_heavy_rescue": 1,
+      "mining_water_rescue": 1,
+      "mining_sludge_pump": 1,
+      "min_pump_speed": 10000
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "mining_missions",
+      "pump_water_amount": 70000
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "fire_stations": 6,
+      "mining_rescue": 2,
+      "mining_pump": 1,
+      "mining_high_capacity_pump": 1,
+      "mining_sludge_pump": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 957,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "958",
+    "name": "Upadek osoby do szybu kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 3500,
+    "generated_by": "",
+    "icons": [
+      "/images/climbing_gruen.png",
+      "/images/climbing_gelb.png",
+      "/images/climbing_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_pwr": 1,
+      "mining_alpinist": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "fire_stations": 6,
+      "mining_rescue": 2,
+      "mining_shaft": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 958,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "958/a",
+    "name": "Upadek osoby do szybu kopalni",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4000,
+    "generated_by": "",
+    "icons": [
+      "/images/climbing_gruen.png",
+      "/images/climbing_gelb.png",
+      "/images/climbing_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_logistics": 1,
+      "mining_pwr": 1,
+      "mining_alpinist": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 3,
+      "fire_stations": 6,
+      "mining_rescue": 3,
+      "mining_shaft": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 958,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "959",
+    "name": "Zerwanie liny wyci\u0105gowej",
+    "place": "Kopalnia\nMiejsce wiercenia",
+    "place_array": ["Kopalnia", "Miejsce wiercenia"],
+    "average_credits": 1800,
+    "generated_by": "",
+    "icons": [
+      "/images/elevator_gruen.png",
+      "/images/elevator_gelb.png",
+      "/images/elevator_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "mining_command": 1,
+      "mining_logistics": 1,
+      "mining_pwr": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [952, 954],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 6,
+      "mining_rescue": 2,
+      "mining_shaft": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 959,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "959/a",
+    "name": "Zerwanie liny wyci\u0105gowej",
+    "place": "Kopalnia\nMiejsce wiercenia",
+    "place_array": ["Kopalnia", "Miejsce wiercenia"],
+    "average_credits": 2400,
+    "generated_by": "",
+    "icons": [
+      "/images/elevator_gruen.png",
+      "/images/elevator_gelb.png",
+      "/images/elevator_rot.png"
+    ],
+    "requirements": {
+      "battalion_chief_vehicles": 1,
+      "mining_command": 1,
+      "mining_logistics": 1,
+      "mining_pwr": 1,
+      "mining_alpinist": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "followup_missions_ids": [952, 954],
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 6,
+      "mining_rescue": 3,
+      "mining_shaft": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 959,
+    "additive_overlays": "a",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "960",
+    "name": "Wyrzut gaz\u00f3w i ska\u0142",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 5500,
+    "generated_by": "",
+    "icons": [
+      "/images/fallingrocks_gruen.png",
+      "/images/fallingrocks_gelb.png",
+      "/images/fallingrocks_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_heavy_rescue": 2,
+      "personnel_educations": { "mining_chromatograph": 1 }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 4,
+      "possible_patient_min": 2,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia",
+      "personnel_educations": { "Chromatografer": 1 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 4,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 960,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "960/a",
+    "name": "Wyrzut gaz\u00f3w i ska\u0142",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 6000,
+    "generated_by": "",
+    "icons": [
+      "/images/fallingrocks_gruen.png",
+      "/images/fallingrocks_gelb.png",
+      "/images/fallingrocks_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_heavy_rescue": 2,
+      "mining_logistics": 1,
+      "personnel_educations": { "mining_chromatograph": 1 }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 4,
+      "possible_patient_min": 2,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia",
+      "personnel_educations": { "Chromatografer": 1 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 4,
+      "mining_rescue": 3
+    },
+    "overlay_index": null,
+    "base_mission_id": 960,
+    "additive_overlays": "a",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "961",
+    "name": "T\u0105pni\u0119cie w kopalni miedzi",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 6000,
+    "generated_by": "",
+    "icons": [
+      "/images/fallingrocks_gruen.png",
+      "/images/fallingrocks_gelb.png",
+      "/images/fallingrocks_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_heavy_rescue": 2,
+      "mining_logistics": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 5,
+      "possible_patient_min": 2,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 4,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 961,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "962",
+    "name": "Siarkowod\u00f3r w kopalni miedzi",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 3500,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "personnel_educations": { "mining_chromatograph": 2 }
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 6,
+      "possible_patient_min": 2,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna",
+      "personnel_educations": { "Chromatografer": 2 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 2,
+      "fire_stations": 3,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 962,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "963",
+    "name": "Po\u017car maszyny pod ziemi\u0105",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4000,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": { "mining_command": 2, "mining_heavy_rescue": 1 },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 3,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 4,
+      "mining_rescue": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 963,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "963/a",
+    "name": "Po\u017car maszyny pod ziemi\u0105",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4500,
+    "generated_by": "",
+    "icons": [
+      "/images/fire_gruen.png",
+      "/images/fire_gelb.png",
+      "/images/fire_rot.png"
+    ],
+    "requirements": { "mining_command": 3, "mining_heavy_rescue": 1 },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 3,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 4,
+      "mining_rescue": 3
+    },
+    "overlay_index": null,
+    "base_mission_id": 963,
+    "additive_overlays": "a",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "964",
+    "name": "Wyciek kwasu siarkowego w hucie",
+    "place": "Fabryka",
+    "place_array": ["Fabryka"],
+    "average_credits": 3000,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_water_rescue": 1,
+      "mining_chemical_pump": 1,
+      "firetrucks": 2,
+      "min_pump_speed": 1000
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 2,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "pump_water_amount": 10000,
+      "allow_without_poi": true,
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 4,
+      "mining_rescue": 1,
+      "mining_pump": 1,
+      "mining_chemical_pump": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 964,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "965",
+    "name": "Ewakuacja g\u00f3rnik\u00f3w z szybu",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4500,
+    "generated_by": "",
+    "icons": [
+      "/images/elevator_gruen.png",
+      "/images/elevator_gelb.png",
+      "/images/elevator_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_logistics": 1,
+      "mining_pwr": 1,
+      "mining_alpinist": 1
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 3,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [0],
+      "patient_specialization_captions": ["Interna"],
+      "patient_specializations": "Interna"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 3,
+      "mining_rescue": 2,
+      "mining_shaft": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 965,
+    "additive_overlays": "",
+    "mission_categories": ["mining"]
+  },
+  {
+    "id": "966",
+    "name": "Zamulenie wyrobiska",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 3500,
+    "generated_by": "",
+    "icons": [
+      "/images/flood_gruen.png",
+      "/images/flood_gelb.png",
+      "/images/flood_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 1,
+      "mining_heavy_rescue": 1,
+      "mining_water_rescue": 1,
+      "mining_sludge_pump": 1,
+      "min_pump_speed": 1000
+    },
+    "chances": { "patient_transport": 30 },
+    "additional": {
+      "possible_patient": 1,
+      "possible_patient_min": 1,
+      "filter_id": "mining_missions",
+      "pump_water_amount": 30000,
+      "patient_at_end_of_mission": true,
+      "patient_specialization_ids": [4],
+      "patient_specialization_captions": ["Traumatologia"],
+      "patient_specializations": "Traumatologia"
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "rescue_stations": 1,
+      "fire_stations": 3,
+      "mining_rescue": 1,
+      "mining_pump": 1,
+      "mining_sludge_pump": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 966,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "967",
+    "name": "Otwarcie otamowanego rejonu",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4500,
+    "generated_by": "",
+    "icons": [
+      "/images/gasleak_gruen.png",
+      "/images/gasleak_gelb.png",
+      "/images/gasleak_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_logistics": 1,
+      "mining_nitro": 1,
+      "personnel_educations": { "mining_chromatograph": 1 }
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "mining_missions",
+      "personnel_educations": { "Chromatografer": 1 }
+    },
+    "prerequisites": {
+      "main_building": 28,
+      "mining_rescue": 2,
+      "mining_coal": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 967,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
+  },
+  {
+    "id": "968",
+    "name": "Budowa tam przeciwwybuchowych",
+    "place": "Kopalnia",
+    "place_array": ["Kopalnia"],
+    "average_credits": 4500,
+    "generated_by": "",
+    "icons": [
+      "/images/constructioncrane_gruen.png",
+      "/images/constructioncrane_gelb.png",
+      "/images/constructioncrane_rot.png"
+    ],
+    "requirements": {
+      "mining_command": 2,
+      "mining_heavy_rescue": 1,
+      "mining_logistics": 2
+    },
+    "chances": {},
+    "additional": { "filter_id": "mining_missions" },
+    "prerequisites": { "main_building": 28, "mining_rescue": 2 },
+    "overlay_index": null,
+    "base_mission_id": 968,
+    "additive_overlays": "",
+    "mission_categories": ["mining", "coal_specialization"]
   }
 ]
